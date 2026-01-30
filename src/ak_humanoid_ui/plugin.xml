@@ -1,0 +1,12 @@
+<library path="src">
+  <class name="AK Humanoid UI" type="ak_humanoid_ui.humanoid_ui.HumanoidUI" base_class_type="rqt_gui_py::Plugin">
+    <description>
+      GUI for controlling humanoid robot joints with AK motors
+    </description>
+    <qtgui>
+      <label>AK Humanoid Control</label>
+      <icon type="theme">system-run</icon>
+      <statustip>Control humanoid robot joints</statustip>
+    </qtgui>
+  </class>
+</library>

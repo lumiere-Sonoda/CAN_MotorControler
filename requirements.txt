@@ -1,0 +1,19 @@
+# Python requirements for Upper Body Humanoid Robot Control
+
+# CAN communication
+python-can>=4.0.0
+
+# YAML configuration
+pyyaml>=6.0
+
+# GUI (Qt5)
+PyQt5>=5.15.0
+
+# ROS 2 dependencies (installed via apt)
+# - rclpy
+# - sensor_msgs
+# - diagnostic_msgs
+# - std_srvs
+
+# Note: ROS 2 packages should be installed via apt:
+# sudo apt install ros-humble-rclpy ros-humble-sensor-msgs ros-humble-diagnostic-msgs

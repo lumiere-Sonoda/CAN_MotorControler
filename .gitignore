@@ -1,0 +1,26 @@
+# ROS 2
+install/
+build/
+log/
+*.pyc
+__pycache__/
+
+# Python
+*.egg-info/
+dist/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*~

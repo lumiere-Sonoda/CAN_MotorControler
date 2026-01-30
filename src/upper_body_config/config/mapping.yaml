@@ -1,0 +1,70 @@
+# Joint mapping configuration for AK motor control
+# デフォルト設定：関節設定が未完のため実機送信されない（警告のみ）
+
+# グローバル設定
+global:
+  # CANエンディアン設定 (big/little)
+  endianness: "big"
+  # 送信周期 (Hz)
+  send_rate: 100.0
+  # 全体の有効/無効（緊急停止用）
+  enable_all: true
+
+# 関節ごとの設定
+joints:
+  left_shoulder_yaw:
+    # この関節を有効にするか
+    enabled: false
+    # 表示名（UI上のラベル）
+    display_name: "左肩Yaw"
+    # ROS joint name（URDFのjoint名と一致）
+    joint_name: "left_shoulder_yaw"
+    # CANインターフェース名（can0, can1, virtualなど）
+    can_interface: ""  # 未設定：警告が出る
+    # Drive ID (0-255)
+    drive_id: null  # 未設定：警告が出る
+    # 方向 (+1 or -1)
+    direction: 1
+    # スケール（表示角deg → モータ角degの倍率）
+    scale: 1.0
+    # オフセット（deg）表示0°に対応するモータ角度
+    offset_deg: 0.0
+    # モータの安全範囲（deg）
+    motor_min_deg: -180.0
+    motor_max_deg: 180.0
+
+  left_shoulder_roll:
+    enabled: false
+    display_name: "左肩Roll"
+    joint_name: "left_shoulder_roll"
+    can_interface: ""
+    drive_id: null
+    direction: 1
+    scale: 1.0
+    offset_deg: 0.0
+    motor_min_deg: -180.0
+    motor_max_deg: 180.0
+
+  left_shoulder_pitch:
+    enabled: false
+    display_name: "左肩Pitch"
+    joint_name: "left_shoulder_pitch"
+    can_interface: ""
+    drive_id: null
+    direction: 1
+    scale: 1.0
+    offset_deg: 0.0
+    motor_min_deg: -180.0
+    motor_max_deg: 180.0
+
+  left_elbow_pitch:
+    enabled: false
+    display_name: "左肘Pitch"
+    joint_name: "left_elbow_pitch"
+    can_interface: ""
+    drive_id: null
+    direction: 1
+    scale: 1.0
+    offset_deg: 0.0
+    motor_min_deg: -180.0
+    motor_max_deg: 180.0
